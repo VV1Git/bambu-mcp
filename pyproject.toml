@@ -2,6 +2,7 @@
 name = "bambu-mcp"
 version = "0.1.0"
 description = "MCP server for preparing and printing Bambu Lab P1S jobs from Claude"
+license = "MIT"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

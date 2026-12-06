@@ -6,6 +6,10 @@ P1S, and read the printer's live status. You keep using Bambu Studio and the pri
 > **Scope.** macOS only (it drives the Bambu Studio app and reads its config). Built and tested
 > against a P1S; other Bambu printers may mostly work but aren't tested. It never modifies your
 > source files, Bambu Studio's settings, or the printer beyond a print you explicitly confirm.
+>
+> **Not affiliated with, endorsed by, or supported by Bambu Lab.** "Bambu Lab", "Bambu Studio"
+> and "P1S" are trademarks of their owner. This is an independent, unofficial tool that drives the
+> publicly available Bambu Studio app; use it at your own risk.
 
 ## What it can do
 
@@ -123,3 +127,7 @@ practice this just uploads the file and you press Print in Studio — the login 
 - Support painting is whole-triangle (by rule), not freehand brush strokes.
 - Object ids can change after auto-arrange/orient; refer to objects by name.
 - Starting a print still ends with you pressing Print in Bambu Studio (firmware signing requirement).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
