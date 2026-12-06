@@ -1,0 +1,25 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Local state and secrets — NEVER commit these.
+# config.json: printer IP, serial, access code.
+config.json
+# .cache/: cloud_auth.json (account token), logs with your user id, camera, pending prints.
+.cache/
+# projects/: your sliced models and undo history.
+projects/
+
+# Abandoned experiments: reverse-engineered signing + the Option A GUI-clicker.
+# Kept locally for history, never published (see attic/README.md).
+attic/
+
+# macOS
+.DS_Store
+
+# Your own model files — not part of the server
+*.stl
+*.step
+*.obj

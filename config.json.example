@@ -1,0 +1,9 @@
+{
+  "printer": {
+    "ip": "",
+    "serial": "",
+    "access_code": ""
+  },
+  "use_bambu_studio_access_code": true,
+  "model_dir": ""
+}
